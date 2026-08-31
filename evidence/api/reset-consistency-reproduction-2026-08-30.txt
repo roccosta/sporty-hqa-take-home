@@ -1,0 +1,12 @@
+=== ITERATION 1 ===
+RESET: {"message":"Balance reset successfully","balance":125.5,"currency":"EUR"}
+GET:   {"balance":120,"currency":"EUR"}
+
+=== ITERATION 2 ===
+RESET: {"message":"Balance reset successfully","balance":125.5,"currency":"EUR"}
+GET:   {"balance":120,"currency":"EUR"}
+
+=== ITERATION 3 ===
+RESET: {"message":"Balance reset successfully","balance":125.5,"currency":"EUR"}
+GET:   {"balance":120,"currency":"EUR"}
+

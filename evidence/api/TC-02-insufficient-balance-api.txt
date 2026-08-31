@@ -1,0 +1,8 @@
+=== TC-02 API insufficient-balance validation ===
+Balance before:
+{"balance":90,"currency":"EUR"}
+Attempt stake=100 with persisted balance=90:
+{"message":"Bet placed successfully","matchId":"premier-league-newcastle-brighton-2026-09-02","selection":"HOME","stake":100,"odds":2,"payout":200,"balance":-10,"currency":"USD"}
+HTTP 200
+Balance after:
+{"balance":-10,"currency":"EUR"}
